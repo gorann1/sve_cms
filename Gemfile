@@ -11,7 +11,7 @@ gem 'jbuilder'
 gem 'bcrypt'
 
 # App
-gem 'inertia_rails', '~> 3.20'
+gem 'inertia_rails', '~> 3.21'
 gem 'dotenv-rails'
 gem 'interaktor'
 gem 'ostruct'
